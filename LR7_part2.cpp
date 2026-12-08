@@ -1,3 +1,5 @@
+// Лабораторная работа №7, часть 2, вариант 1.
+
 #include <iostream>
 #include <thread>
 #include <mutex>
